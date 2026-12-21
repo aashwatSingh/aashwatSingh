@@ -1,28 +1,30 @@
 # Aashwat Singh
 
-I’m a CS junior at UT Dallas (B.S. expected May 2028), based in Frisco, TX. I build PostgreSQL-backed applications and ML pipelines that extract fields from scanned documents and align lyrics to audio. I’m seeking a **Summer 2027 internship in backend engineering, full-stack development, or AI/ML**.
+CS junior at UT Dallas (B.S. expected May 2028), in Frisco, TX. I build backends on PostgreSQL and
+systems that check AI output before anyone relies on it.
+
+**Looking for a Summer 2027 internship in backend, full-stack or applied AI engineering.**
+[LinkedIn](https://linkedin.com/in/aashwat-singh) · [Project demos](https://aashwatsingh.github.io)
+
+## Projects
+
+| Project | What it does | Worth a look |
+| --- | --- | --- |
+| **[tax-shoebox-app](https://github.com/aashwatSingh/tax-shoebox-app)** · [demo](https://aashwatsingh.github.io/tax-shoebox/) | Reads freelancers' receipts and files them on the right tax line | Tries cached answers before calling an LLM. [Benchmarked](https://github.com/aashwatSingh/tax-shoebox-app/tree/master/supabase/bench) on 58,167 real card purchases |
+| **[Walkthru-HackUTD](https://github.com/aashwatSingh/Walkthru-HackUTD)** · [demo](https://aashwatsingh.github.io/walkthru-hackutd/) | Dorm move-in and move-out inspections, pre-reviewed by an AI agent (HackUTD team project) | Tool-calling agent with step and time limits and a fallback; 300 automated checks, including attacks on the database rules |
+| **[songbox](https://github.com/aashwatSingh/songbox)** | Turns a song into a karaoke track: separated vocals, word-timed lyrics, live pitch scoring | FastAPI and PostgreSQL with row-level security between accounts, and an audio ML pipeline (Demucs, Whisper, CREPE) that runs locally or on cloud GPUs |
+| **[amended](https://github.com/aashwatSingh/aashwatSingh.github.io/tree/main/amended)** · [demo](https://aashwatsingh.github.io/amended/) | Compares two editions of an insurance policy PDF and shows which checklist items broke | Found 66 of the 70 changes in the payor's own log, on a policy it was not tuned on |
+| **[linecheck](https://github.com/aashwatSingh/linecheck)** · [demo](https://aashwatsingh.github.io/linecheck/) | Checks every number an AI pulls from a tax return against the page it cites | Plain rules, no model: caught all 13 wrong answers in a scripted 25-run test |
+| **[nle-engine](https://github.com/aashwatSingh/nle-engine)** | A desktop video editor | 37,000 lines of Rust: GPU compositing, audio-clocked playback, 614 tests |
 
 ## Experience
 
-- **Outamation · AI/Computer Vision Extern** — Built a Python pipeline for mortgage PDFs with Pytest regression coverage. It reached **95% field-extraction accuracy** and cut manual review time by **75%**.
-- **Computing Research Association · AI/ML Research Trainee** — Built OCR pipelines for noisy scans and fine-tuned PyTorch models, reducing character error rate by **18%**.
+- **Outamation, AI/Computer Vision Extern** (Jan–Mar 2026): a Python pipeline that extracts fields from
+  mortgage PDFs at 95% accuracy, cutting manual review by 75%.
+- **Computing Research Association, AI/ML Research Trainee** (Jul–Aug 2025): fine-tuned PyTorch models on
+  noisy scans, reducing character error rate by 18%.
 
-## Featured Projects
+## Tools
 
-| Project | What It Does | Key Engineering Detail | Stack |
-| --- | --- | --- | --- |
-| [TaxShoeBox](https://github.com/aashwatSingh/TaxShoeBox) | Organizes expenses and receipts for freelancers filing Schedule C. | Solo build. PostgreSQL enforces per-user row access and calculates yearly totals in one query. | JavaScript, React, Supabase, PostgreSQL |
-| [ProjectForge-Personal](https://github.com/aashwatSingh/ProjectForge-Personal) | Tracks tasks and membership across software teams. | I built the task and membership flows. Project-scoped RLS and a B-tree on `(project_id, user_id)` support role checks. | Python, PostgreSQL, Supabase, React |
-| [Walkthru-HackUTD](https://github.com/aashwatSingh/Walkthru-HackUTD) | Documents move-in and move-out conditions for deposit disputes. | QR codes route students to their room. SHA-256 fingerprints let reviewers detect changes to inspection photos. | JavaScript, React, PostgreSQL, NVIDIA Nemotron |
-| [songbox](https://github.com/aashwatSingh/songbox) | Turns a song into a karaoke track with timed lyrics. | Separates vocals before word alignment and pitch tracking. 55+ automated tests cover the backend. | Python, PyTorch, PostgreSQL, Pytest |
-| [nle-engine](https://github.com/aashwatSingh/nle-engine) | Previews and exports edits from a video timeline. | The timeline drives GPU compositing and audio playback. | Rust |
-
-## Core Stack
-
-```text
-Languages    Python, SQL, TypeScript, JavaScript, Java, C++, Rust
-Backend      PostgreSQL, Supabase, Node.js
-Frontend     React, Next.js
-AI/ML        PyTorch, OpenCV, PyMuPDF, LlamaIndex
-Tooling      Pytest, PowerShell
-```
+Python · TypeScript · SQL · Rust · Java · C++ · PostgreSQL · Supabase · FastAPI · React · Next.js · PyTorch ·
+Pytest · Playwright · GitHub Actions · Claude Code
