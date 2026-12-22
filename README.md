@@ -15,7 +15,7 @@ systems that check AI output before anyone relies on it.
 | **[songbox](https://github.com/aashwatSingh/songbox)** | Turns a song into a karaoke track: separated vocals, word-timed lyrics, live pitch scoring | FastAPI and PostgreSQL with row-level security between accounts, and an audio ML pipeline (Demucs, Whisper, CREPE) that runs locally or on cloud GPUs |
 | **[amended](https://github.com/aashwatSingh/aashwatSingh.github.io/tree/main/amended)** · [demo](https://aashwatsingh.github.io/amended/) | Compares two editions of an insurance policy PDF and shows which checklist items broke | Found 66 of the 70 changes in the payor's own log, on a policy it was not tuned on |
 | **[linecheck](https://github.com/aashwatSingh/linecheck)** · [demo](https://aashwatsingh.github.io/linecheck/) | Checks every number an AI pulls from a tax return against the page it cites | Plain rules, no model: caught all 13 wrong answers in a scripted 25-run test |
-| **[nle-engine](https://github.com/aashwatSingh/nle-engine)** | A desktop video editor | 37,000 lines of Rust: GPU compositing, audio-clocked playback, 614 tests |
+| **[resurvey](https://github.com/aashwatSingh/resurvey)** · [demo](https://aashwatsingh.github.io/resurvey/) | Checks a city's new road survey against its paving records and flags the scores a person should review | On a Massachusetts town's public data, its independent checks flagged 91 of the 148 scores that reviewers had adjusted by hand |
 
 ## Experience
 
