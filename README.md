@@ -26,5 +26,5 @@ systems that check AI output before anyone relies on it.
 
 ## Tools
 
-Python · TypeScript · SQL · Rust · Java · C++ · PostgreSQL · Supabase · FastAPI · React · Next.js · PyTorch ·
+Python · TypeScript · SQL · Java · C++ · PostgreSQL · Supabase · FastAPI · React · Next.js · PyTorch ·
 Pytest · Playwright · GitHub Actions · Claude Code
