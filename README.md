@@ -4,7 +4,7 @@ CS junior at UT Dallas (B.S. expected May 2028), in Frisco, TX. I build backends
 systems that check AI output before anyone relies on it.
 
 **Looking for a Summer 2027 internship in backend, full-stack or applied AI engineering.**
-[LinkedIn](https://linkedin.com/in/aashwat-singh) · [Project demos](https://aashwatsingh.github.io)
+[LinkedIn](https://linkedin.com/in/aashwat-singh) · [Portfolio](https://aashwat-singh.vercel.app)
 
 ## Projects
 
